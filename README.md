@@ -2,13 +2,14 @@
 
 Official [Claude Code](https://code.claude.com) plugin marketplace for [MDLC.ai](https://mdlc.ai).
 
-The `mdlc` plugin connects Claude Code to your MDLC account. You describe your app once in the MDLC wizard, then start its governed build from inside Claude Code with one command.
+The `mdlc` plugin connects Claude Code to your MDLC account. Describe your app by answering a few questions in the terminal (or in the MDLC web wizard), then start its governed build from inside Claude Code.
 
 | Command | What it does |
 |---|---|
 | `/mdlc:start` | Checks the connection and walks you through first-time setup |
-| `/mdlc:projects` | Lists the projects you created in the wizard |
-| `/mdlc:build [project]` | Picks a project and starts its build in the current folder |
+| `/mdlc:new [idea]` | Creates a new project by asking the wizard's questions in the terminal |
+| `/mdlc:projects` | Lists your projects |
+| `/mdlc:build [project]` | Picks a project (or creates one) and starts its build in the current folder |
 
 ## What you need
 
@@ -38,7 +39,17 @@ Restart Claude Code, then run `/mdlc:start` to confirm the connection. `/mcp` sh
 
 > Already added the gateway by hand with `claude mcp add mdlc-gateway ...`? Remove that entry with `claude mcp remove mdlc-gateway` so the tools are not listed twice.
 
-## 2. Define your project in the wizard
+## 2. Define your project
+
+### In the terminal
+
+Run `/mdlc:new` (or choose **New project** in the `/mdlc:build` menu). It asks the same five steps as the web wizard below, with menus for the multiple-choice answers, shows a summary, and creates the project when you confirm. Creating a project uses one build credit. It can then start the build straight away.
+
+You can pass your idea along: `/mdlc:new an invoicing app for freelancers`.
+
+The terminal version skips two web extras: the suggestions panel and the ready-made Claude Design prompt. To design your landing page in Claude Design, use the web wizard's Design step, or put the downloaded `.html` file in your build folder and `/mdlc:build` offers to upload it.
+
+### In the web wizard
 
 Open [dashboard.mdlc.ai → Projects](https://dashboard.mdlc.ai/dashboard/projects) and click **New Project**. The wizard has five steps. Only the project name and "What you're building" are required; every other field makes the build more precise, and each one's hint in the wizard explains what happens if you leave it blank.
 
@@ -61,7 +72,7 @@ Open [dashboard.mdlc.ai → Projects](https://dashboard.mdlc.ai/dashboard/projec
 ## 3. Start the build from Claude Code
 
 1. Make an empty folder for the project and open Claude Code in it.
-2. Run `/mdlc:build`. Pick your project from the menu, or name it: `/mdlc:build my-invoicing-app`.
+2. Run `/mdlc:build`. Pick your project from the menu, or name it: `/mdlc:build my-invoicing-app`. (If you just made it with `/mdlc:new` and chose to start the build there, skip this.)
 3. The first build on a computer asks you to run a one-line setup command once. It installs the build hooks that keep a long build running. Run it in any terminal, or in Claude Code prefixed with `!`, then reply that it's done.
 4. The build runs through research, specification, features and quality gates, and writes its progress to `BUILD-STATE.md`.
 

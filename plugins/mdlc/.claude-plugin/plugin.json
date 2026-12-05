@@ -1,6 +1,6 @@
 {
   "name": "mdlc",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Connect Claude Code to MDLC: list the projects you defined in the MDLC wizard and start a governed build from inside Claude Code.",
   "author": {
     "name": "MDLC.ai",

@@ -17,6 +17,6 @@ Walk the user through MDLC setup. Check each step before moving to the next, and
 
    Stop here and wait.
 
-3. **A project.** If `list_projects` returned no projects, tell the user to define one in the wizard: open https://dashboard.mdlc.ai/dashboard/projects and click **New Project** (five steps: Vision, Users, Refine, Design, Review), then run `/mdlc:build`. If projects exist, list their names and say: "Run /mdlc:build in an empty folder to start one."
+3. **A project.** If `list_projects` returned no projects, tell the user to run `/mdlc:new` to create one right here (five short steps: Vision, Users, Refine, Design, Review), or use the wizard at https://dashboard.mdlc.ai/dashboard/projects. If projects exist, list their names and say: "Run /mdlc:build in an empty folder to start one, or /mdlc:new to create a new project."
 
 4. **Machine setup reminder.** Tell the user in one line that the first build on this computer asks them to run a one-line setup command once; `/mdlc:build` shows it when needed.

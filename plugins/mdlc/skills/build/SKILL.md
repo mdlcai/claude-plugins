@@ -1,5 +1,5 @@
 ---
-description: Pick an MDLC project from the wizard and start its build in this folder
+description: Pick an MDLC project (or create a new one) and start its build in this folder
 argument-hint: "[project name or ID]"
 disable-model-invocation: true
 ---
@@ -8,8 +8,9 @@ Start an MDLC build in the current folder.
 
 1. **Pick the project.** Call `list_projects` from the `mdlc` MCP server.
    - On an authorization error or a missing tool, tell the user to run `/mdlc:start` and stop.
-   - If there are no projects, send the user to the wizard (https://dashboard.mdlc.ai/dashboard/projects, then **New Project**) and stop.
-   - If `$ARGUMENTS` names a project (by name or ID), use it. Otherwise, if there is exactly one project, confirm it with the user; if there are several, ask the user to choose one with a selection menu showing each project's name and created date.
+   - If `$ARGUMENTS` names a project (by name or ID), use it.
+   - Otherwise ask the user to choose with a selection menu: the newest projects (up to 3, each with its name and created date) plus **New project** as the last option. The user can type the name of an older project instead.
+   - If there are no projects, or the user chooses **New project**: read `../new/SKILL.md` relative to this skill's base directory, follow it to create the project, and when the user picks "Start the build here now" there, continue here at step 2 with the new project. If the `mdlc` server has no `create_project` tool, send the user to the wizard instead (https://dashboard.mdlc.ai/dashboard/projects, then **New Project**) and stop.
 
 2. **Check the folder.** List the current directory. If it already contains files that are not from an earlier MDLC build of this same project (no `BUILD-STATE.md`), warn the user that MDLC builds in the current folder and ask whether to continue or switch to an empty folder first.
 
