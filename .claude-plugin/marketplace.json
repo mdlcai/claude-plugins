@@ -11,7 +11,7 @@
     {
       "name": "mdlc",
       "source": "./plugins/mdlc",
-      "description": "Connect Claude Code to MDLC: list the projects you defined in the MDLC wizard and start a governed build from inside Claude Code.",
+      "description": "Connect Claude Code to MDLC: create a project by answering a few questions in the terminal (or pick one from the MDLC wizard) and start a governed build from inside Claude Code.",
       "category": "development",
       "homepage": "https://mdlc.ai"
     }

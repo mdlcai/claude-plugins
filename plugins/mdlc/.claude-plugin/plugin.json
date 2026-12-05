@@ -1,7 +1,7 @@
 {
   "name": "mdlc",
   "version": "0.2.0",
-  "description": "Connect Claude Code to MDLC: list the projects you defined in the MDLC wizard and start a governed build from inside Claude Code.",
+  "description": "Connect Claude Code to MDLC: create a project by answering a few questions in the terminal (or pick one from the MDLC wizard) and start a governed build from inside Claude Code.",
   "author": {
     "name": "MDLC.ai",
     "url": "https://mdlc.ai"
@@ -10,7 +10,12 @@
   "repository": "https://github.com/mdlcai/claude-plugins",
   "license": "MIT",
   "privacyPolicyUrl": "https://mdlc.ai/privacy.html",
-  "keywords": ["mdlc", "build", "governance", "mcp"],
+  "keywords": [
+    "mdlc",
+    "build",
+    "governance",
+    "mcp"
+  ],
   "userConfig": {
     "api_key": {
       "type": "string",
