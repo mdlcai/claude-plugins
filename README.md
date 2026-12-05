@@ -50,7 +50,12 @@ Open [dashboard.mdlc.ai → Projects](https://dashboard.mdlc.ai/dashboard/projec
    Build time is time spent building, not elapsed time; usage-limit pauses add to the elapsed time. You can expand this step to add a separate problem statement and why existing solutions fall short.
 2. **Users.** Who it's for, 3 to 5 key workflows ("As a freelancer, I send an invoice in under 2 minutes"), success metrics with numbers, and non-goals. Workflows you list here must work end to end before the build passes its final checks, and non-goals keep the build from adding features you didn't ask for.
 3. **Refine** (optional). Expected scale, HTTPS or HTTP, and domain signals such as payments, webhooks, email or image uploads. Each signal turns on a matching checklist in the build. A suggestions panel proposes values based on what you wrote; accept or ignore them.
-4. **Design** (optional). Pick a design archetype, theme and brand accent color. If you designed your landing page in Claude Design, export it as a standalone `.html` file and upload it here; the build uses its colors, type and spacing exactly.
+4. **Design** (optional). Pick a design archetype, theme and brand accent color. To design the landing page yourself:
+   1. Open **Build one in Claude Design** and click **Copy prompt**. The prompt is written for your project.
+   2. Click **Open Claude Design**, start a new Design in Claude, and paste the prompt.
+   3. When you like the result, download it as HTML (a single `.html` file) and upload it here.
+
+   A design made with the wizard's prompt is copied exactly: its colors, fonts and spacing become the build's. A design made another way still works; if the build can't copy it exactly, the upload shows a note with a fix prompt to paste back into the same Claude chat. Upload the design while creating the project; it can't be added afterwards.
 5. **Review.** Check your inputs and read the pre-build review. Its findings are advisory. Click **Generate** to save the project. This uses one build credit.
 
 ## 3. Start the build from Claude Code
