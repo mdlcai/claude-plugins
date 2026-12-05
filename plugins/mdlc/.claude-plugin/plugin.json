@@ -1,0 +1,23 @@
+{
+  "name": "mdlc",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to MDLC: list the projects you defined in the MDLC wizard and start a governed build from inside Claude Code.",
+  "author": {
+    "name": "MDLC.ai",
+    "url": "https://mdlc.ai"
+  },
+  "homepage": "https://mdlc.ai",
+  "repository": "https://github.com/mdlcai/claude-plugins",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://mdlc.ai/privacy.html",
+  "keywords": ["mdlc", "build", "governance", "mcp"],
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "MDLC API key",
+      "description": "Create one at https://dashboard.mdlc.ai/dashboard/api-keys (starts with sk-mdlc-). Stored in your system's secure credential store.",
+      "required": true,
+      "sensitive": true
+    }
+  }
+}

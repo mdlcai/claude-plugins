@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mdlc": {
+      "type": "http",
+      "url": "https://mcp.mdlc.ai/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}
