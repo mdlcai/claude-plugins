@@ -22,14 +22,14 @@ In Claude Code:
 
 ```
 /plugin marketplace add mdlcai/claude-plugins
-/plugin install mdlc@mdlc
+/plugin install mdlc@mdlc.ai
 ```
 
 Or from a terminal:
 
 ```
 claude plugin marketplace add mdlcai/claude-plugins
-claude plugin install mdlc@mdlc
+claude plugin install mdlc@mdlc.ai
 ```
 
 Claude Code asks for your **MDLC API key** when the plugin is enabled. Create one at [dashboard.mdlc.ai → API Keys](https://dashboard.mdlc.ai/dashboard/api-keys) (it starts with `sk-mdlc-`). The key is stored in your system's secure credential store, not in a settings file. To change it later, run `/plugin`, open `mdlc`, and choose Configure.
