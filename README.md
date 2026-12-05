@@ -55,7 +55,7 @@ Open [dashboard.mdlc.ai → Projects](https://dashboard.mdlc.ai/dashboard/projec
    2. Click **Open Claude Design**, start a new Design in Claude, and paste the prompt.
    3. When you like the result, download it as HTML (a single `.html` file) and upload it here.
 
-   A design made with the wizard's prompt is copied exactly: its colors, fonts and spacing become the build's. A design made another way still works; if the build can't copy it exactly, the upload shows a note with a fix prompt to paste back into the same Claude chat. Upload the design while creating the project; it can't be added afterwards.
+   A design made with the wizard's prompt is copied exactly: its colors, fonts and spacing become the build's. A design made another way still works; if the build can't copy it exactly, the upload shows a note with a fix prompt to paste back into the same Claude chat. Forgot to upload it? Put the `.html` file in your build folder and `/mdlc:build` offers to upload it before the build starts.
 5. **Review.** Check your inputs and read the pre-build review. Its findings are advisory. Click **Generate** to save the project. This uses one build credit.
 
 ## 3. Start the build from Claude Code
@@ -74,7 +74,7 @@ node "<home>/.claude/hooks/mdlc.mjs" status --watch
 ## Troubleshooting
 
 - **`/mdlc:start` says it is not connected.** Check the key under `/plugin` → `mdlc` → Configure, then restart Claude Code.
-- **`/mdlc:build` asks you to paste the build prompt.** Your account's gateway doesn't offer the prompt yet. Open [Projects](https://dashboard.mdlc.ai/dashboard/projects), choose View on the project, click **Copy Build Prompt**, and paste it into Claude Code.
+- **`/mdlc:build` asks you to paste the build prompt.** It couldn't fetch the prompt itself. Run `/mcp` to check that `mdlc` is connected, or open [Projects](https://dashboard.mdlc.ai/dashboard/projects), choose View on the project, click **Copy Build Prompt**, and paste it into Claude Code.
 - **Out of builds.** See [pricing](https://mdlc.ai/#pricing).
 
 ## Privacy
